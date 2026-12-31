@@ -53,10 +53,10 @@ class ChinasaEmmanuel:
 
 <div align="center">
   <a href="https://github.com/Emzbrown/Emmanuel-Assistant">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Emzbrown&repo=Emmanuel-Assistant&theme=tokyonight&hide_border=true" alt="Emmanuel Assistant repository" />
+    <img src="./assets/card-emmanuel-assistant.svg" alt="Emmanuel Assistant repository" width="48%" />
   </a>
   <a href="https://github.com/Emzbrown/Emzy_Blog">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Emzbrown&repo=Emzy_Blog&theme=tokyonight&hide_border=true" alt="Emzy Blog repository" />
+    <img src="./assets/card-emzy-blog.svg" alt="Emzy Blog repository" width="48%" />
   </a>
 </div>
 
