@@ -1,0 +1,58 @@
+<svg width="360" height="180" viewBox="0 0 360 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Most Used Languages">
+  <defs>
+    <linearGradient id="bgL" x1="0" y1="0" x2="360" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1a1b27"/>
+      <stop offset="100%" stop-color="#161822"/>
+    </linearGradient>
+    <linearGradient id="accL" x1="0" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdae"/>
+      <stop offset="100%" stop-color="#70a5fd"/>
+    </linearGradient>
+    <clipPath id="barClip">
+      <rect x="24" y="50" width="312" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+  <rect x="0.75" y="0.75" width="358.5" height="178.5" rx="8" fill="url(#bgL)" stroke="#292e42" stroke-width="1.5"/>
+  <rect x="0" y="0" width="360" height="3" rx="1.5" fill="url(#accL)"/>
+  <text x="24" y="34" fill="#70a5fd" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700">Most Used Languages</text>
+
+  <!-- Stacked progress bar (width 312) -->
+  <rect x="24" y="50" width="312" height="10" rx="5" fill="#292e42"/>
+  <g clip-path="url(#barClip)">
+    <rect x="24" y="50" width="285.4" height="10" fill="#3572A5"/>
+    <rect x="309.4" y="50" width="8.3" height="10" fill="#00B4AB"/>
+    <rect x="317.7" y="50" width="7.8" height="10" fill="#e34c26"/>
+    <rect x="325.5" y="50" width="5.8" height="10" fill="#f1e05a"/>
+    <rect x="331.3" y="50" width="3.7" height="10" fill="#663399"/>
+    <rect x="335" y="50" width="1" height="10" fill="#4e6fc4"/>
+  </g>
+
+  <!-- Compact 2-column legend -->
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#a9b1d6">
+    <!-- Column 1 -->
+    <circle cx="29" cy="84" r="5" fill="#3572A5"/>
+    <text x="41" y="88"><tspan fill="#c0caf5" font-weight="600">Python</tspan> 91.48%</text>
+
+    <circle cx="29" cy="108" r="5" fill="#00B4AB"/>
+    <text x="41" y="112"><tspan fill="#c0caf5" font-weight="600">Dart</tspan> 2.67%</text>
+
+    <circle cx="29" cy="132" r="5" fill="#e34c26"/>
+    <text x="41" y="136"><tspan fill="#c0caf5" font-weight="600">HTML</tspan> 2.49%</text>
+
+    <circle cx="29" cy="156" r="5" fill="#f1e05a"/>
+    <text x="41" y="160"><tspan fill="#c0caf5" font-weight="600">JavaScript</tspan> 1.85%</text>
+
+    <!-- Column 2 -->
+    <circle cx="195" cy="84" r="5" fill="#663399"/>
+    <text x="207" y="88"><tspan fill="#c0caf5" font-weight="600">CSS</tspan> 1.20%</text>
+
+    <circle cx="195" cy="108" r="5" fill="#4e6fc4"/>
+    <text x="207" y="112"><tspan fill="#c0caf5" font-weight="600">PowerShell</tspan> 0.18%</text>
+
+    <circle cx="195" cy="132" r="5" fill="#C1F12E"/>
+    <text x="207" y="136"><tspan fill="#c0caf5" font-weight="600">Batchfile</tspan> 0.06%</text>
+
+    <circle cx="195" cy="156" r="5" fill="#89e051"/>
+    <text x="207" y="160"><tspan fill="#c0caf5" font-weight="600">Shell</tspan> 0.05%</text>
+  </g>
+</svg>
