@@ -49,12 +49,14 @@ class ChinasaEmmanuel:
 
 ---
 
-### 📌 Featured Project
+### 📌 Featured Projects
 
 <div align="center">
-  <!-- Change `repo=` to any repository you want to pin here -->
-  <a href="https://github.com/Emzbrown/emzy-blog">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Emzbrown&repo=emzy-blog&theme=tokyonight&hide_border=true" alt="Featured repository" />
+  <a href="https://github.com/Emzbrown/Emmanuel-Assistant">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Emzbrown&repo=Emmanuel-Assistant&theme=tokyonight&hide_border=true" alt="Emmanuel Assistant repository" />
+  </a>
+  <a href="https://github.com/Emzbrown/Emzy_Blog">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Emzbrown&repo=Emzy_Blog&theme=tokyonight&hide_border=true" alt="Emzy Blog repository" />
   </a>
 </div>
 
