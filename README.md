@@ -65,8 +65,8 @@ class ChinasaEmmanuel:
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Emzbrown&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Emzbrown&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  <img height="170" src="./assets/stats.svg" alt="GitHub stats" />
+  <img height="170" src="./assets/top-langs.svg" alt="Top languages" />
   <br>
   <img width="95%" src="https://streak-stats.demolab.com?user=Emzbrown&theme=tokyonight&hide_border=true&border_radius=10" alt="Contribution streak" />
 </div>
